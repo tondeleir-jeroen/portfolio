@@ -43,47 +43,47 @@
 
             <main id="inhoud" class="p-4 rounded-lg lg:col-span-2">
                 <h1 class="mb-2 text-3xl font-bold tracking-tight">Contact</h1>
-                <p class="mb-6 text-(--color-muted-accent)">Velden met een <span class="font-semibold text-red-700">*</span> zijn verplicht.</p>
+                <p class="mb-6">Velden met een <span class="font-semibold text-red-500">*</span> zijn verplicht.</p>
 
                 <form name="contact" method="post" data-netlify="true" class="grid gap-4 lg:grid-cols-2 max-w-3xl">
                     <div>
-                        <label for="naam" class="block font-medium">naam <span class="text-red-700" aria-hidden="true">*</span></label>
-                        <input type="text" id="naam" name="naam" autocomplete="name" required class="mt-1 w-full rounded border border-gray-400 bg-white px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-(--color-accent-light) text-black">
+                        <label for="naam" class="block font-medium">naam <span class="text-red-500" aria-hidden="true">*</span></label>
+                        <input type="text" id="naam" name="naam" autocomplete="name" required class="mt-1 w-full rounded border border-gray-400 bg-white/95 px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-(--color-accent-light) text-black">
                     </div>
 
                     <div>
-                        <label for="mail" class="block font-medium">e-mail <span class="text-red-700" aria-hidden="true">*</span></label>
+                        <label for="mail" class="block font-medium">e-mail <span class="text-red-500" aria-hidden="true">*</span></label>
                         <input type="email" id="mail" name="mail" autocomplete="email" pattern="[a-z0-9._%+\-]+@[a-z0-9.\-]+\.[a-z]{2,}$" required aria-describedby="mail-hulp mail-fout"
-                            class="peer mt-1 w-full rounded border border-gray-400 bg-white px-3 py-2 user-invalid:border-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light) text-black">
-                        <p id="mail-hulp" class="mt-1 text-sm text-(--color-muted-accent)">Vul een e-mailadres in zoals naam@voorbeeld.be.</p>
-                        <p id="mail-fout" class="mt-1 hidden text-sm font-semibold text-red-700 peer-user-invalid:block">Dit e-mailadres klopt niet. Vul het in zoals naam@voorbeeld.be.</p>
+                            class="peer mt-1 w-full rounded border border-gray-400 bg-white/95 px-3 py-2 user-invalid:border-red-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light) text-black">
+                        <p id="mail-hulp" class="mt-1 text-sm">Vul een e-mailadres in zoals naam@voorbeeld.be.</p>
+                        <p id="mail-fout" class="mt-1 hidden text-sm font-semibold text-red-500 peer-user-invalid:block">Dit e-mailadres klopt niet. Vul het in zoals naam@voorbeeld.be.</p>
                     </div>
 
                     <div class="lg:col-span-2">
-                        <label for="bericht" class="block font-medium">je bericht <span class="text-red-700"
+                        <label for="bericht" class="block font-medium">je bericht <span class="text-red-500"
                                 aria-hidden="true">*</span></label>
                         <textarea id="bericht" name="bericht" rows="5" required minlength="10"
-                            aria-describedby="bericht-hulp bericht-fout" class="peer mt-1 w-full rounded border border-gray-400 bg-white px-3 py-2 user-invalid:border-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light) text-black"></textarea>
-                        <p id="bericht-hulp" class="mt-1 text-sm text-(--color-muted-accent)">Schrijf minstens tien tekens.</p>
-                        <p id="bericht-fout" class="mt-1 hidden text-sm font-semibold text-red-700 peer-user-invalid:block">Je bericht is te kort. Schrijf minstens tien tekens.</p>
+                            aria-describedby="bericht-hulp bericht-fout" class="peer mt-1 w-full rounded border border-gray-400 bg-white/95 px-3 py-2 user-invalid:border-red-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light) text-black"></textarea>
+                        <p id="bericht-hulp" class="mt-1 text-sm">Schrijf minstens tien tekens.</p>
+                        <p id="bericht-fout" class="mt-1 hidden text-sm font-semibold text-red-500 peer-user-invalid:block">Je bericht is te kort. Schrijf minstens tien tekens.</p>
                     </div>
 
                     <div class="lg:col-span-2">
-                        <button type="submit" class="rounded bg-white/7 text-[15px] px-7 py-3 font-semibold border border-[#555555] text-white hover:bg-black focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light) focus-visible:bg-black">
+                        <button type="submit" class="rounded bg-white/7 text-[15px] px-7 py-3 font-semibold border border-[#555555] hover:border-(--color-accent-light) text-white hover:bg-black focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light) focus-visible:bg-black">
                             Verstuur
                         </button>
-                        <p class="mt-4 text-sm text-(--color-muted-accent)">Ik gebruik je gegevens enkel om je te antwoorden.</p>
+                        <p class="mt-4 text-sm">Ik gebruik je gegevens enkel om je te antwoorden.</p>
                     </div>
                 </form>
             </main>
 
             <aside class="p-4 rounded-lg bg-(--color-background) text-white">
                 <h2 class="mt-5 text-2xl font-semibold tracking-tight">Laten we praten</h2>
-                <p class="mt-2 text-sm leading-relaxed text-zinc-400">Stuur me een bericht, bel even of connecteer online.</p>
+                <p class="mt-2 text-sm leading-relaxed">Stuur me een bericht, bel even of connecteer met mij online.</p>
                 <address class="mt-6 grid gap-3 not-italic md:max-lg:grid-cols-2">
                     
                     <a href="mailto:jeroen.tondeleir@student.ap.be"
-                        class="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/3 p-4 hover:border-(--color-accent-light) hover:bg-white/7 focus-visible:border-(--color-accent-light) focus-visible:outline-none focus-visible:bg-white/7">
+                        class="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/3 p-4 hover:border-(--color-accent-light) hover:bg-white/7 focus-visible:border-(--color-accent-light) focus-visible:outline-none focus-visible:bg-white/7 mb-5">
                         <span
                             class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white/10 text-current transition-colors duration-200 group-hover:text-current group-focus-visible:text-current">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -101,7 +101,7 @@
                     </a>
                     
                     <a href="tel:+32470000000"
-                        class="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/3 p-4 transition duration-200 hover:border-(--color-accent-light) hover:bg-white/7 focus-visible:outline-none focus-visible:border-(--color-accent-light) focus-visible:bg-white/7">
+                        class="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/3 p-4 transition duration-200 hover:border-(--color-accent-light) hover:bg-white/7 focus-visible:outline-none focus-visible:border-(--color-accent-light) focus-visible:bg-white/7 mb-5">
                         <span
                             class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white/10 text-white transition-colors duration-200 group-hover:text-current group-focus-visible:text-current">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6" aria-hidden="true">
@@ -114,7 +114,7 @@
                         </span>
                     </a>
                     <a href="https://www.linkedin.com/" target="_blank" rel="noopener"
-                        class="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/3 p-4 transition duration-200 hover:border-(--color-accent-light) hover:bg-white/7 focus-visible:outline-none focus-visible:border-(--color-accent-light) focus-visible:bg-white/7">
+                        class="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/3 p-4 transition duration-200 hover:border-(--color-accent-light) hover:bg-white/7 focus-visible:outline-none focus-visible:border-(--color-accent-light) focus-visible:bg-white/7 mb-5">
                         <span
                             class="flex h-10 w-10 items-center justify-center rounded-xl bg-white/10 text-white transition-colors duration-200 group-hover:text-current group-focus-visible:text-current">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-6.5 w-6.5" aria-hidden="true">
