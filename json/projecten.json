@@ -7,38 +7,38 @@
         "link": "project-webwiz.html"
     },
     {
-        "titel": "Thuisnetwerk met VLAN's",
-        "samenvatting": "Mijn thuisnetwerk, verdeeld in aparte VLAN's voor computers, gasten en slimme apparaten.",
+        "titel": "Project 2",
+        "samenvatting": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iure laborum ad minus.",
         "afbeelding": "assets/images/fillers/smallfiller.png",
-        "alt": "Schema van een thuisnetwerk met drie VLAN's",
+        "alt": "Lorem ipsum",
         "link": "project2.html"
     },
     {
-        "titel": "Netwerkschema voor een klein kantoor",
-        "samenvatting": "Een schema van de apparaten en kabels in een kantoor met tien werkplekken.",
+        "titel": "Project 3",
+        "samenvatting": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iure laborum ad minus.",
         "afbeelding": "assets/images/fillers/smallfiller.png",
-        "alt": "Een netwerkschema met een router, twee switches en tien computers",
+        "alt": "Lorem ipsum",
         "link": "project3.html"
     },
     {
-        "titel": "Weerpagina voor Antwerpen",
-        "samenvatting": "Een pagina die de temperatuur en de wind van vandaag ophaalt bij een API.",
+        "titel": "Project 4",
+        "samenvatting": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iure laborum ad minus.",
         "afbeelding": "assets/images/fillers/smallfiller.png",
-        "alt": "Een pagina met de temperatuur van Antwerpen",
+        "alt": "Lorem ipsum",
         "link": "project4.html"
     },
     {
-        "titel": "Mijn portfoliowebsite",
-        "samenvatting": "De website die je nu bekijkt, gemaakt met HTML, Tailwind en een beetje JavaScript.",
+        "titel": "Project 5",
+        "samenvatting": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iure laborum ad minus.",
         "afbeelding": "assets/images/fillers/smallfiller.png",
-        "alt": "De startpagina van mijn portfolio",
+        "alt": "Lorem ipsum",
         "link": "project5.html"
     },
     {
-        "titel": "Back-ups voor een familiebedrijf",
-        "samenvatting": "Een plan om elke nacht automatisch een kopie van alle bestanden te bewaren.",
+        "titel": "Project 6",
+        "samenvatting": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iure laborum ad minus.",
         "afbeelding": "assets/images/fillers/smallfiller.png",
-        "alt": "Een tekening van een computer, een schijf en een wolk",
+        "alt": "Lorem ipsum",
         "link": "project6.html"
     }
 ]
