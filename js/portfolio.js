@@ -29,6 +29,7 @@ fetch("json/projecten.json")
             afbeelding.alt = project.alt;
 
             kaartje.querySelector('[data-veld="titel"]').textContent = project.titel;
+            kaartje.querySelector('[data-veld="samenvatting"]').textContent = project.samenvatting;
 
             lijst.append(kaartje);
         }
