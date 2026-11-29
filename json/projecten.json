@@ -1,7 +1,7 @@
 [
     {
         "titel": "WebWiz",
-        "samenvatting": "Een kleine webserver op een Raspberry Pi die mijn eerste website toont.",
+        "samenvatting": "Ontwerp van een gestructureerd bedrijfsnetwerk voor Webwiz, met focus op schaalbaarheid, veiligheid en efficiënt kabelbeheer.",
         "afbeelding": "assets/images/fillers/smallfiller.png",
         "alt": "Een screenshot van het project WebWiz",
         "link": "project-webwiz.html"
