@@ -7,6 +7,11 @@
     <title>Contact</title>
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+    <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script defer src="js/contact-kaart.js"></script>
     <link rel="icon" type="image/x-icon" href="assets/images/logo/logo.svg">
 </head>
 
@@ -47,20 +52,20 @@
 
                 <form name="contact" method="post" data-netlify="true" class="grid gap-4 lg:grid-cols-2 max-w-3xl">
                     <div>
-                        <label for="naam" class="block font-medium">naam <span class="text-red-500" aria-hidden="true">*</span></label>
+                        <label for="naam" class="block font-medium mb-2">naam <span class="text-red-500" aria-hidden="true">*</span></label>
                         <input type="text" id="naam" name="naam" autocomplete="name" required class="mt-1 w-full rounded border border-gray-400 bg-white/95 px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-(--color-accent-light) text-black">
                     </div>
 
                     <div>
-                        <label for="mail" class="block font-medium">e-mail <span class="text-red-500" aria-hidden="true">*</span></label>
+                        <label for="mail" class="block font-medium mb-2">e-mail <span class="text-red-500" aria-hidden="true">*</span></label>
                         <input type="email" id="mail" name="mail" autocomplete="email" pattern="[a-z0-9._%+\-]+@[a-z0-9.\-]+\.[a-z]{2,}$" required aria-describedby="mail-hulp mail-fout"
-                            class="peer mt-1 w-full rounded border border-gray-400 bg-white/95 px-3 py-2 user-invalid:border-red-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light) text-black">
+                            class="peer mt-1 mb-2 w-full rounded border border-gray-400 bg-white/95 px-3 py-2 user-invalid:border-red-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light) text-black">
                         <p id="mail-hulp" class="mt-1 text-sm">Vul een e-mailadres in zoals naam@voorbeeld.be.</p>
                         <p id="mail-fout" class="mt-1 hidden text-sm font-semibold text-red-500 peer-user-invalid:block">Dit e-mailadres klopt niet. Vul het in zoals naam@voorbeeld.be.</p>
                     </div>
 
                     <div class="lg:col-span-2">
-                        <label for="bericht" class="block font-medium">je bericht <span class="text-red-500"
+                        <label for="bericht" class="block font-medium mb-2">je bericht <span class="text-red-500"
                                 aria-hidden="true">*</span></label>
                         <textarea id="bericht" name="bericht" rows="5" required minlength="10"
                             aria-describedby="bericht-hulp bericht-fout" class="peer mt-1 w-full rounded border border-gray-400 bg-white/95 px-3 py-2 user-invalid:border-red-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light) text-black"></textarea>

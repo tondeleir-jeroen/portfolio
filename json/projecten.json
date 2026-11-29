@@ -1,0 +1,44 @@
+[
+    {
+        "titel": "WebWiz",
+        "samenvatting": "Een kleine webserver op een Raspberry Pi die mijn eerste website toont.",
+        "afbeelding": "assets/images/fillers/smallfiller.png",
+        "alt": "Een screenshot van het project WebWiz",
+        "link": "project-webwiz.html"
+    },
+    {
+        "titel": "Thuisnetwerk met VLAN's",
+        "samenvatting": "Mijn thuisnetwerk, verdeeld in aparte VLAN's voor computers, gasten en slimme apparaten.",
+        "afbeelding": "assets/images/fillers/smallfiller.png",
+        "alt": "Schema van een thuisnetwerk met drie VLAN's",
+        "link": "project2.html"
+    },
+    {
+        "titel": "Netwerkschema voor een klein kantoor",
+        "samenvatting": "Een schema van de apparaten en kabels in een kantoor met tien werkplekken.",
+        "afbeelding": "assets/images/fillers/smallfiller.png",
+        "alt": "Een netwerkschema met een router, twee switches en tien computers",
+        "link": "project3.html"
+    },
+    {
+        "titel": "Weerpagina voor Antwerpen",
+        "samenvatting": "Een pagina die de temperatuur en de wind van vandaag ophaalt bij een API.",
+        "afbeelding": "assets/images/fillers/smallfiller.png",
+        "alt": "Een pagina met de temperatuur van Antwerpen",
+        "link": "project4.html"
+    },
+    {
+        "titel": "Mijn portfoliowebsite",
+        "samenvatting": "De website die je nu bekijkt, gemaakt met HTML, Tailwind en een beetje JavaScript.",
+        "afbeelding": "assets/images/fillers/smallfiller.png",
+        "alt": "De startpagina van mijn portfolio",
+        "link": "project5.html"
+    },
+    {
+        "titel": "Back-ups voor een familiebedrijf",
+        "samenvatting": "Een plan om elke nacht automatisch een kopie van alle bestanden te bewaren.",
+        "afbeelding": "assets/images/fillers/smallfiller.png",
+        "alt": "Een tekening van een computer, een schijf en een wolk",
+        "link": "project6.html"
+    }
+]
