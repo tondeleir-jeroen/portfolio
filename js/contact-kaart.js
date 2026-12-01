@@ -1,9 +1,9 @@
-const kaart = L.map("kaart").setView([51.2696169, 4.6746734], 13);
+const kaart = L.map("kaart").setView([51.2696169, 4.6746734], 9);
 
 //Rode marker
 const customIcon = L.icon({
     iconUrl: "data:image/svg+xml," + encodeURIComponent(`
-        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="41" viewBox="0 0 25 41">
+        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="30" viewBox="0 0 25 41">
             <path
                 d="M12.5 0C5.6 0 0 5.6 0 12.5C0 22 12.5 41 12.5 41S25 22 25 12.5C25 5.6 19.4 0 12.5 0Z"
                 fill="#dc2626"
