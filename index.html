@@ -1,48 +1,61 @@
-    <!DOCTYPE html>
-    <html lang="nl-BE">
+<!DOCTYPE html>
+<html lang="nl-BE">
 
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Home</title>
-        <link rel="stylesheet" href="css/tailwind.css">
-        <link rel="stylesheet" href="css/style.css">
-        <script defer src="js/portfolio.js"></script>
-        <script defer src="js/menu.js"></script>
-        <script defer src="js/script.js"></script>
-        <link rel="icon" href="/assets/images/logo/favicon/favicon-32.png" sizes="32x32" />
-        <link rel="apple-touch-icon" href="/assets/images/logo/favicon/apple-touch-icon.png" />
-        <meta name="apple-mobile-web-app-title" content="JT Portfolio" />
-        <meta name="theme-color" content="#0F172A" />
-        <link rel="manifest" href="assets/images/logo/favicon/site.webmanifest" />
-        <link rel="icon" type="image/x-icon" href="assets/images/logo/logo.svg">
-    </head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/portfolio.js"></script>
+    <script defer src="js/menu.js"></script>
+    <script defer src="js/script.js"></script>
+    <script defer src="js/dark-mode.js"></script>
+    <link rel="icon" href="/assets/images/logo/favicon/favicon-32.png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/assets/images/logo/favicon/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="JT Portfolio" />
+    <meta name="theme-color" content="#0F172A" />
+    <link rel="manifest" href="assets/images/logo/favicon/site.webmanifest" />
+    <link rel="icon" type="image/x-icon" href="assets/images/logo/logo.svg">
+</head>
 
-    <body>
-        <div class="bg-(--color-background) max-w-6xl mx-auto p-2.5">
+<body>
+    <div class="bg-(--color-background) max-w-6xl mx-auto p-2.5">
 
-            <a href="#inhoud"
-                class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-(--color-background) focus:px-4 focus:py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">
-                Ga naar de inhoud
+        <a href="#inhoud"
+            class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-(--color-background) focus:px-4 focus:py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">
+            Ga naar de inhoud
+        </a>
+
+        <header class="flex flex-wrap mb-4 justify-between items-center rounded-lg pl-2.5">
+            <a href="index.html"
+                class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">
+                <img class="h-14 w-14" src="assets/images/logo/logo.svg" alt="Logo" width="600" height="600">
             </a>
-
-            <header class="flex flex-wrap mb-4 justify-between items-center rounded-lg pl-2.5">
-                <a href="index.html" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">
-                    <img class="h-14 w-14" src="assets/images/logo/logo.svg" alt="Logo" width="600" height="600">
-                </a>
-
+            <div class="flex items-center gap-2">
                 <input type="checkbox" id="menu-knop" class="peer sr-only">
-                <label for="menu-knop" class="px-3 py-2 mr-2.5 cursor-pointer rounded-lg border border-gray-300 peer-focus-visible:outline-2 md:hidden peer-focus-visible:outline-offset-2 peer-focus-visible:outline-(--color-accent-light)"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu preview-icon"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg></label>
+                <label for="menu-knop"
+                    class="px-3 py-2 mr-2.5 cursor-pointer rounded-lg border border-gray-300 peer-focus-visible:outline-2 md:hidden peer-focus-visible:outline-offset-2 peer-focus-visible:outline-(--color-accent-light)"><svg
+                        xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-menu preview-icon">
+                        <path d="M4 5h16" />
+                        <path d="M4 12h16" />
+                        <path d="M4 19h16" />
+                    </svg></label>
 
                 <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
                     <ul class="flex flex-col md:flex-row md:items-center gap-x-1 gap-y-2 pr-2.5">
-                        <li><a href="index.html" aria-current="page" class="block px-3.5 py-2 border-b-2 border-b-(--color-accent-light) font-semibold hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light) focus-visible:bg-white/10">Home</a></li>
+                        <li><a href="index.html" aria-current="page"
+                                class="block px-3.5 py-2 border-b-2 border-b-(--color-accent-light) font-semibold hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light) focus-visible:bg-white/10">Home</a>
+                        </li>
                         <li aria-hidden="true" class="hidden md:block py-2">|</li>
                         <li class="group relative">
                             <a href="portfolio.html"
                                 class="block px-3.5 py-2 font-semibold hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">Portfolio
                             </a>
-                            <ul class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border border-gray-300 bg-(--color-background) p-2 shadow group-hover:block group-focus-within:block">
+                            <ul
+                                class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border border-gray-300 bg-(--color-background) p-2 shadow group-hover:block group-focus-within:block">
                                 <li>
                                     <a href="project-webwiz.html"
                                         class="block px-3.5 py-2 border-b-2 border-transparent hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">WebWiz
@@ -50,163 +63,246 @@
                                 </li>
                                 <li>
                                     <a href="project2.html"
-                                        class="block px-3.5 py-2 border-b-2 border-transparent hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">Project 2
+                                        class="block px-3.5 py-2 border-b-2 border-transparent hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">Project
+                                        2
                                     </a>
                                 </li>
                                 <li>
                                     <a href="project3.html"
-                                        class="block px-3.5 py-2 border-b-2 border-transparent hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">Project 3
+                                        class="block px-3.5 py-2 border-b-2 border-transparent hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">Project
+                                        3
                                     </a>
                                 </li>
                                 <li>
                                     <a href="project4.html"
-                                        class="block px-3.5 py-2 border-b-2 border-transparent hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">Project 4
+                                        class="block px-3.5 py-2 border-b-2 border-transparent hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">Project
+                                        4
                                     </a>
                                 </li>
                                 <li>
                                     <a href="project5.html"
-                                        class="block px-3.5 py-2 border-b-2 border-transparent hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">Project 5
+                                        class="block px-3.5 py-2 border-b-2 border-transparent hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">Project
+                                        5
                                     </a>
                                 </li>
                                 <li>
                                     <a href="project6.html"
-                                        class="block px-3.5 py-2 border-b-2 border-transparent hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">Project 6
+                                        class="block px-3.5 py-2 border-b-2 border-transparent hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">Project
+                                        6
                                     </a>
                                 </li>
                             </ul>
                         </li>
                         <li aria-hidden="true" class="hidden md:block py-2">|</li>
-                        <li><a href="contact.html" class="block px-3.5 py-2 border-b-2 border-transparent hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light) focus-visible:bg-white/10">Contact</a></li>
+                        <li><a href="contact.html"
+                                class="block px-3.5 py-2 border-b-2 border-transparent hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light) focus-visible:bg-white/10">Contact</a>
+                        </li>
                     </ul>
                 </nav>
-            </header>
-
-            <!-- <div class="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_340px] gap-6 mb-4"> -->
-            <div class="grid grid-cols-1 lg:grid-cols-3 py-4 gap-4">
-
-                <main id="inhoud" class="p-4 rounded-lg lg:col-span-2">
-                    <h1 class="text-2xl font-bold mb-4 md:text-4xl">Jeroen Tondeleir, <br>Systeem- en Netwerkbeheerder</h1>
-                    <p class="max-w-2xl leading-relaxed mb-4">
-                        Mijn naam is Jeroen en ik ben een student aan de AP Hogeschool Antwerpen.<br> 
-                        Momenteel ben ik bezig met een graduaat Systeem- en Netwerkbeheer, welkom op mijn site.<br><br>
-                        Ik ben vooral detailgericht en heb al enkele jaren werkervaring. Behalve vroegere stages heb ik 3 jaar gewerkt als Teleagent (Support Agent Specialist) in Sofia, Bulgarije en 1 jaar als Technisch ICT-Coördinator op BuSO Berkenbeek te Wuustwezel.<br><br>
-                        In mijn vrije tijd ben ik vooral bezig met lezen, naar muziek te luisteren, zorgen voor katten en soms gamen (alleen of met vrienden).<br><br>
-                        Om mijn kansen op de jobmarkt te vergroten ben ik dit jaar terug gestart met studeren om mijn kennis te vergroten en mij bij te scholen in nieuwe technieken. De keuze voor de richting Systeem- en Netwerkbeheer was snel gemaakt. Door mijn vorige werkervaring merkte ik al snel op dat ik een grote voorkeur had om mensen te helpen en dat mijn sterkte vooral zit in het veld van hardware, servers en troubleshooting. Programmeren of design waren nooit mijn sterkte, maar mensen helpen, problemen oplossen en alles wat te maken heeft met netwerken en computers vind ik super interessant.<br><br>
-
-                        Dit loopt ook door naar mijn eigen leven, ik heb in 2022 mijn eerste pc gebouwd en in 2024 deze kennis gebruikt om een nieuwe server te maken voor mijn werk.<br>
-                        Daarnaast stond ik vaak als vrijwilliger bij events voor EHBO.<br><br>
-                        Mijn favoriete lessen op dit moment zijn de labo’s waar ik hands-on ervaring kan opdoen. Als ik echt een favoriet moet kiezen zou dat serverbeheer zijn.<br>
-                        Momenteel bestaat mijn curriculum uit webtechnologie, serverbeheer, scripting, projectvaardigheden, datacom & netwerken en last but not least besturingssystemen.<br><br>
-                        Natuurlijk loopt het terug opnieuw beginnen te studeren als 29-jarige niet van een leien dakje. Terug in de mindset komen van een student is niet gemakkelijk. En hoewel ik niet aan mijn vaardigheden twijfel, moet ik wel toegeven dat er toch nog regelmatig dingen zijn die ik niet weet.<br><br>
-
-                        Wat mij toch een beetje uniek maakt, is dat ik naast de kennis die ik op school opdoe, ook al enkele jaren werkervaring heb. Hierdoor combineer ik de theoretische kennis uit mijn opleiding met praktische ervaring, wat volgens mij een meerwaarde is voor iemand die binnenkort afstudeert.<br><br>
-
-                        Tijdens mijn stage zou ik mijn opgedane kennis graag in de praktijk toepassen. Tegelijkertijd wil ik mijn kennis verder uitbreiden door te leren werken met de programma's en technologieën die het bedrijf gebruikt.
-                    </p>
-
-                    <div class="flex flex-wrap gap-4 mb-4">
-                        <a href="portfolio.html" class="bg-white/7 border border-[#555555] hover:border-(--color-accent-light) font-semibold text-[15px] px-7 py-3 rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">
-                            Bekijk portfolio</a>
-                        <a href="contact.html" class="hidden md:block bg-white/7 font-semibold text-[15px] px-7 py-3 rounded border border-[#555555] hover:border-(--color-accent-light) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">Contact</a>
-                    </div>
-                </main>
-
-                <aside class="self-start sticky lg:top-4 p-4 rounded-lg grid grid-cols-1 md:max-lg:grid-cols-2 gap-4 md:max-lg:gap-6 lg:gap-1">
-                    <div class="border-b md:border-b-0 lg:border-b mb-4">
-                        <div class="flex flex-col md:max-lg:flex-row md:max-lg:items-center md:max-lg:gap-4">
-                            <img class="mx-auto rounded-full size-28 object-cover md:max-lg:mx-0 lg:mx-auto lg:size-36 lg:mt-13 mb-4" src="assets/images/foto/jeroen.webp" alt="Portretfoto van Jeroen" width="685" height="779">
-                            <h2 class="font-bold mb-4 text-center text-xl md:text-left lg:text-center">Jeroen Tondeleir</h2>
-                        </div>
-                        <h3 class="font-bold mb-2 md:mt-6 lg:mt-0 uppercase">Korte bio</h3>
-                        <p class="mb-4">Ik ben student Systeem- en Netwerkbeheer aan de AP Hogeschool Antwerpen.<br>
-                        Met mijn eerdere werkervaring in IT-support en ICT-coördinatie combineer ik praktische kennis met een passie voor netwerken, servers en troubleshooting.</p>
-                    </div>
-                    <div >
-                        <h3 class="font-bold mb-4 uppercase">Skills</h3>
-                        <ul class="flex flex-wrap items-start gap-2 border-b">
-                            <li class="bg-teal-400/10 text-teal-300 text-sm px-3 py-1 rounded-full border border-(--color-accent-dark)">Skill 1</li>
-                            <li class="bg-teal-400/10 text-teal-300 text-sm px-3 py-1 rounded-full border border-(--color-accent-dark)">Skill 2</li>
-                            <li class="bg-teal-400/10 text-teal-300 text-sm px-3 py-1 rounded-full border border-(--color-accent-dark)">Skill 3</li>
-                            <li class="bg-teal-400/10 text-teal-300 text-sm px-3 py-1 rounded-full border border-(--color-accent-dark)">Skill 4</li>
-                            <li class="bg-teal-400/10 text-teal-300 text-sm px-3 py-1 rounded-full border border-(--color-accent-dark)">Skill 5</li>
-                            <li class="bg-teal-400/10 text-teal-300 text-sm px-3 py-1 rounded-full border border-(--color-accent-dark) mb-4">Skill 6</li>
-                        </ul>
-                        <h3 class="font-bold mt-4 mb-2 uppercase">Sociale media</h3>
-                        <ul class="flex gap-2.5 mb-4">
-                            <li>
-                                <a href="mailto:jeroen.tondeleir@student.ap.be" aria-label="E-mail" class="inline-flex rounded p-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">
-                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" class="w-6.5 h-6.5" aria-hidden="true">
-                                        <rect width="20" height="16" x="2" y="4" rx="2" />
-                                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
-                                    </svg>
-                                </a>
-                            </li>
-                            <li>
-                                <a href="https://www.linkedin.com/" aria-label="LinkedIn" class="inline-flex rounded p-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">
-                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-6.5 w-6.5" aria-hidden="true">
-                                        <path d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 118.3 6.5a1.78 1.78 0 01-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0013 14.19a.66.66 0 000 .14V19h-3v-9h2.9v1.3a3.11 3.11 0 012.7-1.4c1.55 0 3.36.86 3.36 3.66z">
-                                        </path>
-                                    </svg>
-                                </a>
-                            </li>
-                            <li>
-                                <a href="https://github.com/tondeleir-jeroen" aria-label="GitHub" class="inline-flex rounded p-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">
-                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 98 96" class="w-6 h-6" aria-hidden="true">
-                                        <g clip-path="url(#github-home)">
-                                            <path
-                                                d="M41.4395 69.3848C28.8066 67.8535 19.9062 58.7617 19.9062 46.9902C19.9062 42.2051 21.6289 37.0371 24.5 33.5918C23.2559 30.4336 23.4473 23.7344 24.8828 20.959C28.7109 20.4805 33.8789 22.4902 36.9414 25.2656C40.5781 24.1172 44.4062 23.543 49.0957 23.543C53.7852 23.543 57.6133 24.1172 61.0586 25.1699C64.0254 22.4902 69.2891 20.4805 73.1172 20.959C74.457 23.543 74.6484 30.2422 73.4043 33.4961C76.4668 37.1328 78.0937 42.0137 78.0937 46.9902C78.0937 58.7617 69.1934 67.6621 56.3691 69.2891C59.623 71.3945 61.8242 75.9883 61.8242 81.252L61.8242 91.2051C61.8242 94.0762 64.2168 95.7031 67.0879 94.5547C84.4102 87.9512 98 70.6289 98 49.1914C98 22.1074 75.9883 6.69539e-07 48.9043 4.309e-07C21.8203 1.92261e-07 -1.9479e-07 22.1074 -4.3343e-07 49.1914C-6.20631e-07 70.4375 13.4941 88.0469 31.6777 94.6504C34.2617 95.6074 36.75 93.8848 36.75 91.3008L36.75 83.6445C35.4102 84.2188 33.6875 84.6016 32.1562 84.6016C25.8398 84.6016 22.1074 81.1563 19.4277 74.7441C18.375 72.1602 17.2266 70.6289 15.0254 70.3418C13.877 70.2461 13.4941 69.7676 13.4941 69.1934C13.4941 68.0449 15.4082 67.1836 17.3223 67.1836C20.0977 67.1836 22.4902 68.9063 24.9785 72.4473C26.8926 75.2227 28.9023 76.4668 31.2949 76.4668C33.6875 76.4668 35.2187 75.6055 37.4199 73.4043C39.0469 71.7773 40.291 70.3418 41.4395 69.3848Z" fill="currentColor" />
-                                        </g>
-                                        <defs>
-                                            <clipPath id="github-home">
-                                                <rect width="98" height="96" fill="white" />
-                                            </clipPath>
-                                        </defs>
-                                    </svg>
-                                </a>
-                            </li>
-                        </ul>
-                    </div>
-                    
-                </aside>
+                    <button id="modus-knop" type="button" aria-label="Schakel naar lichte modus"
+                    class="flex items-center justify-center gap-2 rounded-xl border px-4 py-2 text-sm text-(--color-text-primary) transition duration-200 hover:border-(--color-accent-light) hover:bg-white/10 focus-visible:outline-none focus-visible:border-(--color-accent-light)">
+                    <svg id="icoon-zon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                        class="w-6.5 h-6.5" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4" />
+                        <path d="M12 2v2" />
+                        <path d="M12 20v2" />
+                        <path d="m4.93 4.93 1.42 1.42" />
+                        <path d="m17.65 17.65 1.42 1.42" />
+                        <path d="M2 12h2" />
+                        <path d="M20 12h2" />
+                        <path d="m6.35 17.65-1.42 1.42" />
+                        <path d="m19.07 4.93-1.42 1.42" />
+                    </svg>
+                    <svg id="icoon-maan" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                        class="hidden w-7 h-7" aria-hidden="true">
+                        <path
+                            d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.463.402.807a6.5 6.5 0 0 0 8.268 8.268c.344-.215.829-.003.803.397" />
+                    </svg>
+                </button>
             </div>
+        </header>
 
-            <footer class="flex flex-col gap-4 text-sm sm:justify-between sm:items-center sm:flex-row rounded-lg p-2.5">
-                <p>&copy; <span data-jaar></span> Jeroen Tondeleir - Student Systeem- en Netwerkbeheer</p>
-                <ul class="flex flex-wrap gap-2">
-                    <li>
-                        <a href="mailto:jeroen.tondeleir@student.ap.be" aria-label="E-mail" class="inline-flex rounded p-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" class="w-6.5 h-6.5" aria-hidden="true">
-                                <rect width="20" height="16" x="2" y="4" rx="2" />
-                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
-                            </svg>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.linkedin.com/" aria-label="LinkedIn" class="inline-flex rounded p-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-6.5 w-6.5" aria-hidden="true">
-                                <path d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 118.3 6.5a1.78 1.78 0 01-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0013 14.19a.66.66 0 000 .14V19h-3v-9h2.9v1.3a3.11 3.11 0 012.7-1.4c1.55 0 3.36.86 3.36 3.66z">
-                                </path>
-                            </svg>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://github.com/tondeleir-jeroen" aria-label="GitHub" class="inline-flex rounded p-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 98 96" class="w-6 h-6" aria-hidden="true">
-                                <g clip-path="url(#github-footer)">
+        <!-- <div class="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_340px] gap-6 mb-4"> -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 py-4 gap-4">
+
+            <main id="inhoud" class="p-4 rounded-lg lg:col-span-2">
+                <h1 class="text-2xl font-bold mb-4 md:text-4xl">Jeroen Tondeleir, <br>Systeem- en Netwerkbeheerder</h1>
+                <p class="max-w-2xl leading-relaxed mb-4">
+                    Mijn naam is Jeroen en ik ben een student aan de AP Hogeschool Antwerpen.<br>
+                    Momenteel ben ik bezig met een graduaat Systeem- en Netwerkbeheer, welkom op mijn site.<br><br>
+                    Ik ben vooral detailgericht en heb al enkele jaren werkervaring. Behalve vroegere stages heb ik 3
+                    jaar gewerkt als Teleagent (Support Agent Specialist) in Sofia, Bulgarije en 1 jaar als Technisch
+                    ICT-Coördinator op BuSO Berkenbeek te Wuustwezel.<br><br>
+                    In mijn vrije tijd ben ik vooral bezig met lezen, naar muziek te luisteren, zorgen voor katten en
+                    soms gamen (alleen of met vrienden).<br><br>
+                    Om mijn kansen op de jobmarkt te vergroten ben ik dit jaar terug gestart met studeren om mijn kennis
+                    te vergroten en mij bij te scholen in nieuwe technieken. De keuze voor de richting Systeem- en
+                    Netwerkbeheer was snel gemaakt. Door mijn vorige werkervaring merkte ik al snel op dat ik een grote
+                    voorkeur had om mensen te helpen en dat mijn sterkte vooral zit in het veld van hardware, servers en
+                    troubleshooting. Programmeren of design waren nooit mijn sterkte, maar mensen helpen, problemen
+                    oplossen en alles wat te maken heeft met netwerken en computers vind ik super interessant.<br><br>
+
+                    Dit loopt ook door naar mijn eigen leven, ik heb in 2022 mijn eerste pc gebouwd en in 2024 deze
+                    kennis gebruikt om een nieuwe server te maken voor mijn werk.<br>
+                    Daarnaast stond ik vaak als vrijwilliger bij events voor EHBO.<br><br>
+                    Mijn favoriete lessen op dit moment zijn de labo’s waar ik hands-on ervaring kan opdoen. Als ik echt
+                    een favoriet moet kiezen zou dat serverbeheer zijn.<br>
+                    Momenteel bestaat mijn curriculum uit webtechnologie, serverbeheer, scripting, projectvaardigheden,
+                    datacom & netwerken en last but not least besturingssystemen.<br><br>
+                    Natuurlijk loopt het terug opnieuw beginnen te studeren als 29-jarige niet van een leien dakje.
+                    Terug in de mindset komen van een student is niet gemakkelijk. En hoewel ik niet aan mijn
+                    vaardigheden twijfel, moet ik wel toegeven dat er toch nog regelmatig dingen zijn die ik niet
+                    weet.<br><br>
+
+                    Wat mij toch een beetje uniek maakt, is dat ik naast de kennis die ik op school opdoe, ook al enkele
+                    jaren werkervaring heb. Hierdoor combineer ik de theoretische kennis uit mijn opleiding met
+                    praktische ervaring, wat volgens mij een meerwaarde is voor iemand die binnenkort
+                    afstudeert.<br><br>
+
+                    Tijdens mijn stage zou ik mijn opgedane kennis graag in de praktijk toepassen. Tegelijkertijd wil ik
+                    mijn kennis verder uitbreiden door te leren werken met de programma's en technologieën die het
+                    bedrijf gebruikt.
+                </p>
+
+                <div class="flex flex-wrap gap-4 mb-4">
+                    <a href="portfolio.html"
+                        class="bg-white/7 border border-[#555555] hover:border-(--color-accent-light) font-semibold text-[15px] px-7 py-3 rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">
+                        Bekijk portfolio</a>
+                    <a href="contact.html"
+                        class="hidden md:block bg-white/7 font-semibold text-[15px] px-7 py-3 rounded border border-[#555555] hover:border-(--color-accent-light) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">Contact</a>
+                </div>
+            </main>
+
+            <aside
+                class="self-start sticky lg:top-4 p-4 rounded-lg grid grid-cols-1 md:max-lg:grid-cols-2 gap-4 md:max-lg:gap-6 lg:gap-1">
+                <div class="border-b md:border-b-0 lg:border-b mb-4">
+                    <div class="flex flex-col md:max-lg:flex-row md:max-lg:items-center md:max-lg:gap-4">
+                        <img class="mx-auto rounded-full size-28 object-cover md:max-lg:mx-0 lg:mx-auto lg:size-36 lg:mt-13 mb-4"
+                            src="assets/images/foto/jeroen.webp" alt="Portretfoto van Jeroen" width="685" height="779">
+                        <h2 class="font-bold mb-4 text-center text-xl md:text-left lg:text-center">Jeroen Tondeleir</h2>
+                    </div>
+                    <h3 class="font-bold mb-2 md:mt-6 lg:mt-0 uppercase">Korte bio</h3>
+                    <p class="mb-4">Ik ben student Systeem- en Netwerkbeheer aan de AP Hogeschool Antwerpen.<br>
+                        Met mijn eerdere werkervaring in IT-support en ICT-coördinatie combineer ik praktische kennis
+                        met een passie voor netwerken, servers en troubleshooting.</p>
+                </div>
+                <div>
+                    <h3 class="font-bold mb-4 uppercase">Skills</h3>
+                    <ul class="flex flex-wrap items-start gap-2 border-b">
+                        <li
+                            class="bg-teal-400/10 text-teal-300 text-sm px-3 py-1 rounded-full border border-(--color-accent-dark)">
+                            Skill 1</li>
+                        <li
+                            class="bg-teal-400/10 text-teal-300 text-sm px-3 py-1 rounded-full border border-(--color-accent-dark)">
+                            Skill 2</li>
+                        <li
+                            class="bg-teal-400/10 text-teal-300 text-sm px-3 py-1 rounded-full border border-(--color-accent-dark)">
+                            Skill 3</li>
+                        <li
+                            class="bg-teal-400/10 text-teal-300 text-sm px-3 py-1 rounded-full border border-(--color-accent-dark)">
+                            Skill 4</li>
+                        <li
+                            class="bg-teal-400/10 text-teal-300 text-sm px-3 py-1 rounded-full border border-(--color-accent-dark)">
+                            Skill 5</li>
+                        <li
+                            class="bg-teal-400/10 text-teal-300 text-sm px-3 py-1 rounded-full border border-(--color-accent-dark) mb-4">
+                            Skill 6</li>
+                    </ul>
+                    <h3 class="font-bold mt-4 mb-2 uppercase">Sociale media</h3>
+                    <ul class="flex gap-2.5 mb-4">
+                        <li>
+                            <a href="mailto:jeroen.tondeleir@student.ap.be" aria-label="E-mail"
+                                class="inline-flex rounded p-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2.3" stroke-linecap="round"
+                                    stroke-linejoin="round" class="w-6.5 h-6.5" aria-hidden="true">
+                                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.linkedin.com/" aria-label="LinkedIn"
+                                class="inline-flex rounded p-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                    class="h-6.5 w-6.5" aria-hidden="true">
                                     <path
-                                        d="M41.4395 69.3848C28.8066 67.8535 19.9062 58.7617 19.9062 46.9902C19.9062 42.2051 21.6289 37.0371 24.5 33.5918C23.2559 30.4336 23.4473 23.7344 24.8828 20.959C28.7109 20.4805 33.8789 22.4902 36.9414 25.2656C40.5781 24.1172 44.4062 23.543 49.0957 23.543C53.7852 23.543 57.6133 24.1172 61.0586 25.1699C64.0254 22.4902 69.2891 20.4805 73.1172 20.959C74.457 23.543 74.6484 30.2422 73.4043 33.4961C76.4668 37.1328 78.0937 42.0137 78.0937 46.9902C78.0937 58.7617 69.1934 67.6621 56.3691 69.2891C59.623 71.3945 61.8242 75.9883 61.8242 81.252L61.8242 91.2051C61.8242 94.0762 64.2168 95.7031 67.0879 94.5547C84.4102 87.9512 98 70.6289 98 49.1914C98 22.1074 75.9883 6.69539e-07 48.9043 4.309e-07C21.8203 1.92261e-07 -1.9479e-07 22.1074 -4.3343e-07 49.1914C-6.20631e-07 70.4375 13.4941 88.0469 31.6777 94.6504C34.2617 95.6074 36.75 93.8848 36.75 91.3008L36.75 83.6445C35.4102 84.2188 33.6875 84.6016 32.1562 84.6016C25.8398 84.6016 22.1074 81.1563 19.4277 74.7441C18.375 72.1602 17.2266 70.6289 15.0254 70.3418C13.877 70.2461 13.4941 69.7676 13.4941 69.1934C13.4941 68.0449 15.4082 67.1836 17.3223 67.1836C20.0977 67.1836 22.4902 68.9063 24.9785 72.4473C26.8926 75.2227 28.9023 76.4668 31.2949 76.4668C33.6875 76.4668 35.2187 75.6055 37.4199 73.4043C39.0469 71.7773 40.291 70.3418 41.4395 69.3848Z" fill="currentColor" />
-                                </g>
-                                <defs>
-                                    <clipPath id="github-footer">
-                                        <rect width="98" height="96" fill="white" />
-                                    </clipPath>
-                                </defs>
-                            </svg>
-                        </a>
-                    </li>
-                </ul>
-            </footer>
-        </div>
-    </body>
+                                        d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 118.3 6.5a1.78 1.78 0 01-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0013 14.19a.66.66 0 000 .14V19h-3v-9h2.9v1.3a3.11 3.11 0 012.7-1.4c1.55 0 3.36.86 3.36 3.66z">
+                                    </path>
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/tondeleir-jeroen" aria-label="GitHub"
+                                class="inline-flex rounded p-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 98 96" class="w-6 h-6"
+                                    aria-hidden="true">
+                                    <g clip-path="url(#github-home)">
+                                        <path
+                                            d="M41.4395 69.3848C28.8066 67.8535 19.9062 58.7617 19.9062 46.9902C19.9062 42.2051 21.6289 37.0371 24.5 33.5918C23.2559 30.4336 23.4473 23.7344 24.8828 20.959C28.7109 20.4805 33.8789 22.4902 36.9414 25.2656C40.5781 24.1172 44.4062 23.543 49.0957 23.543C53.7852 23.543 57.6133 24.1172 61.0586 25.1699C64.0254 22.4902 69.2891 20.4805 73.1172 20.959C74.457 23.543 74.6484 30.2422 73.4043 33.4961C76.4668 37.1328 78.0937 42.0137 78.0937 46.9902C78.0937 58.7617 69.1934 67.6621 56.3691 69.2891C59.623 71.3945 61.8242 75.9883 61.8242 81.252L61.8242 91.2051C61.8242 94.0762 64.2168 95.7031 67.0879 94.5547C84.4102 87.9512 98 70.6289 98 49.1914C98 22.1074 75.9883 6.69539e-07 48.9043 4.309e-07C21.8203 1.92261e-07 -1.9479e-07 22.1074 -4.3343e-07 49.1914C-6.20631e-07 70.4375 13.4941 88.0469 31.6777 94.6504C34.2617 95.6074 36.75 93.8848 36.75 91.3008L36.75 83.6445C35.4102 84.2188 33.6875 84.6016 32.1562 84.6016C25.8398 84.6016 22.1074 81.1563 19.4277 74.7441C18.375 72.1602 17.2266 70.6289 15.0254 70.3418C13.877 70.2461 13.4941 69.7676 13.4941 69.1934C13.4941 68.0449 15.4082 67.1836 17.3223 67.1836C20.0977 67.1836 22.4902 68.9063 24.9785 72.4473C26.8926 75.2227 28.9023 76.4668 31.2949 76.4668C33.6875 76.4668 35.2187 75.6055 37.4199 73.4043C39.0469 71.7773 40.291 70.3418 41.4395 69.3848Z"
+                                            fill="currentColor" />
+                                    </g>
+                                    <defs>
+                                        <clipPath id="github-home">
+                                            <rect width="98" height="96" fill="white" />
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
 
-    </html>
+            </aside>
+        </div>
+
+        <footer class="flex flex-col gap-4 text-sm sm:justify-between sm:items-center sm:flex-row rounded-lg p-2.5">
+            <p>&copy; <span data-jaar></span> Jeroen Tondeleir - Student Systeem- en Netwerkbeheer</p>
+            <ul class="flex flex-wrap gap-2">
+                <li>
+                    <a href="mailto:jeroen.tondeleir@student.ap.be" aria-label="E-mail"
+                        class="inline-flex rounded p-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" class="w-6.5 h-6.5"
+                            aria-hidden="true">
+                            <rect width="20" height="16" x="2" y="4" rx="2" />
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                        </svg>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.linkedin.com/" aria-label="LinkedIn"
+                        class="inline-flex rounded p-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                            class="h-6.5 w-6.5" aria-hidden="true">
+                            <path
+                                d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 118.3 6.5a1.78 1.78 0 01-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0013 14.19a.66.66 0 000 .14V19h-3v-9h2.9v1.3a3.11 3.11 0 012.7-1.4c1.55 0 3.36.86 3.36 3.66z">
+                            </path>
+                        </svg>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/tondeleir-jeroen" aria-label="GitHub"
+                        class="inline-flex rounded p-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 98 96" class="w-6 h-6" aria-hidden="true">
+                            <g clip-path="url(#github-footer)">
+                                <path
+                                    d="M41.4395 69.3848C28.8066 67.8535 19.9062 58.7617 19.9062 46.9902C19.9062 42.2051 21.6289 37.0371 24.5 33.5918C23.2559 30.4336 23.4473 23.7344 24.8828 20.959C28.7109 20.4805 33.8789 22.4902 36.9414 25.2656C40.5781 24.1172 44.4062 23.543 49.0957 23.543C53.7852 23.543 57.6133 24.1172 61.0586 25.1699C64.0254 22.4902 69.2891 20.4805 73.1172 20.959C74.457 23.543 74.6484 30.2422 73.4043 33.4961C76.4668 37.1328 78.0937 42.0137 78.0937 46.9902C78.0937 58.7617 69.1934 67.6621 56.3691 69.2891C59.623 71.3945 61.8242 75.9883 61.8242 81.252L61.8242 91.2051C61.8242 94.0762 64.2168 95.7031 67.0879 94.5547C84.4102 87.9512 98 70.6289 98 49.1914C98 22.1074 75.9883 6.69539e-07 48.9043 4.309e-07C21.8203 1.92261e-07 -1.9479e-07 22.1074 -4.3343e-07 49.1914C-6.20631e-07 70.4375 13.4941 88.0469 31.6777 94.6504C34.2617 95.6074 36.75 93.8848 36.75 91.3008L36.75 83.6445C35.4102 84.2188 33.6875 84.6016 32.1562 84.6016C25.8398 84.6016 22.1074 81.1563 19.4277 74.7441C18.375 72.1602 17.2266 70.6289 15.0254 70.3418C13.877 70.2461 13.4941 69.7676 13.4941 69.1934C13.4941 68.0449 15.4082 67.1836 17.3223 67.1836C20.0977 67.1836 22.4902 68.9063 24.9785 72.4473C26.8926 75.2227 28.9023 76.4668 31.2949 76.4668C33.6875 76.4668 35.2187 75.6055 37.4199 73.4043C39.0469 71.7773 40.291 70.3418 41.4395 69.3848Z"
+                                    fill="currentColor" />
+                            </g>
+                            <defs>
+                                <clipPath id="github-footer">
+                                    <rect width="98" height="96" fill="white" />
+                                </clipPath>
+                            </defs>
+                        </svg>
+                    </a>
+                </li>
+            </ul>
+        </footer>
+    </div>
+</body>
+
+</html>

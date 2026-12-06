@@ -55,6 +55,8 @@ button:focus-visible {
     color: var(--color-accent-light);
 }
 
+/* light mode */
+
 :root.light {
     color-scheme: light;
 
