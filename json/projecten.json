@@ -2,42 +2,42 @@
     {
         "titel": "WebWiz",
         "samenvatting": "Ontwerp van een gestructureerd bedrijfsnetwerk voor Webwiz, met focus op schaalbaarheid, veiligheid en efficiënt kabelbeheer.",
-        "afbeelding": "assets/images/projecten/project-webwiz.png",
+        "afbeelding": "assets/images/projecten/project-webwiz-kaart.webp",
         "alt": "Een screenshot van het project WebWiz",
         "link": "project-webwiz.html"
     },
     {
         "titel": "Project 2",
         "samenvatting": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iure laborum ad minus.",
-        "afbeelding": "assets/images/fillers/smallfiller.png",
+        "afbeelding": "assets/images/fillers/small-logo-filler.png",
         "alt": "Lorem ipsum",
         "link": "project2.html"
     },
     {
         "titel": "Project 3",
         "samenvatting": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iure laborum ad minus.",
-        "afbeelding": "assets/images/fillers/smallfiller.png",
+        "afbeelding": "assets/images/fillers/small-logo-filler.png",
         "alt": "Lorem ipsum",
         "link": "project3.html"
     },
     {
         "titel": "Project 4",
         "samenvatting": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iure laborum ad minus.",
-        "afbeelding": "assets/images/fillers/smallfiller.png",
+        "afbeelding": "assets/images/fillers/small-logo-filler.png",
         "alt": "Lorem ipsum",
         "link": "project4.html"
     },
     {
         "titel": "Project 5",
         "samenvatting": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iure laborum ad minus.",
-        "afbeelding": "assets/images/fillers/smallfiller.png",
+        "afbeelding": "assets/images/fillers/small-logo-filler.png",
         "alt": "Lorem ipsum",
         "link": "project5.html"
     },
     {
         "titel": "Project 6",
         "samenvatting": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iure laborum ad minus.",
-        "afbeelding": "assets/images/fillers/smallfiller.png",
+        "afbeelding": "assets/images/fillers/small-logo-filler.png",
         "alt": "Lorem ipsum",
         "link": "project6.html"
     }
