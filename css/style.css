@@ -14,6 +14,7 @@ body {
 /* comment */
 
 :root {
+
     /* Backgrounds */
     --color-background: #0F172A;
     --color-background-secondary: #111E41;
@@ -44,4 +45,31 @@ a:hover {
 
 a:focus-visible {
     color: var(--color-accent-light);
+}
+
+button:hover {
+    color: var(--color-accent-light);
+}
+
+button:focus-visible {
+    color: var(--color-accent-light);
+}
+
+:root.light {
+    color-scheme: light;
+
+    --color-background: #FFFFFF;
+    --color-background-secondary: #F1F5F9;
+
+    --color-accent: #0D9488;
+    --color-accent-light: #0F766E;
+    --color-accent-dark: #115E59;
+
+    --color-muted-accent: #637B87;
+
+    --color-text-primary: #112833;
+    --color-text-secondary: #334155;
+    --color-text-tertiary: #475569;
+    --color-text-muted: #64748B;
+    --color-text-subtle: #94A3B8;
 }
