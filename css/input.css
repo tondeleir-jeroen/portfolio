@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 @custom-variant dark (&:where(:not(.light), :not(.light) *));
+@custom-variant light (&:where(.light, .light *));
 
 @layer base {
     html {
