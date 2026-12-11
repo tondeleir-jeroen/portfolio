@@ -27,15 +27,87 @@
             Ga naar de inhoud
         </a>
 
-        <header class="flex flex-wrap mb-4 justify-between items-center rounded-lg pl-2.5">
+        <header
+            class="grid grid-cols-[1fr_auto] md:grid-cols-[auto_1fr_auto] items-center gap-x-2 gap-y-3 mb-4 rounded-lg pl-2.5">
             <a href="index.html"
-                class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">
+                class="col-start-1 row-start-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">
                 <img class="h-14 w-14" src="assets/images/logo/logo.svg" alt="Logo" width="600" height="600">
             </a>
-            <div class="flex items-center gap-2">
-                <input type="checkbox" id="menu-knop" class="peer sr-only">
+
+            <input type="checkbox" id="menu-knop" class="peer sr-only">
+
+            <nav aria-label="Hoofdmenu"
+                class="hidden col-span-2 col-start-1 row-start-2 w-full peer-checked:block md:col-span-1 md:col-start-2 md:row-start-1 md:block md:w-auto md:justify-self-end">
+                <ul class="flex flex-col md:flex-row md:items-center gap-x-1 gap-y-2 pr-2.5">
+                    <li><a href="index.html" 
+                            class="block px-3.5 py-2 border-b-2 border-transparent font-semibold hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light) focus-visible:bg-white/10">Home</a>
+                    </li>
+                    <li aria-hidden="true" class="hidden md:block py-2">|</li>
+                    <li class="group relative">
+                        <div class="flex items-center">
+
+                            <a href="portfolio.html"
+                                class="block px-3.5 py-2 font-semibold hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">Portfolio
+                            </a>
+
+                            <button type="button" id="portfolio-menu-knop" aria-expanded="false"
+                                aria-controls="portfolio-submenu" aria-label="Toon portfolio submenu"
+                                class="px-2 py-2 rounded-lg hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light) xl:hidden">
+
+                                <svg id="portfolio-pijltje" xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+
+                                    <path d="m6 9 6 6 6-6" />
+                                </svg>
+                            </button>
+
+                        </div>
+                        <ul id="portfolio-submenu"
+                            class="hidden pl-4 md:absolute md:left-0 md:top-full md:z-10 md:min-w-56 md:rounded-lg md:border md:border-gray-300 md:bg-(--color-background) md:p-2 md:shadow xl:group-hover:block xl:group-focus-within:block">
+                            <li>
+                                <a href="project-webwiz.html"
+                                    class="block px-3.5 py-2 border-b-2 border-transparent hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">WebWiz
+                                </a>
+                            </li>
+                            <li>
+                                <a href="project2.html" aria-current="page"
+                                    class="block px-3.5 py-2 border-b-2 border-b-(--color-accent-light) hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">Project 2
+                                </a>
+                            </li>
+                            <li>
+                                <a href="project3.html"
+                                    class="block px-3.5 py-2 border-b-2 border-transparent hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">Project 3
+                                </a>
+                            </li>
+                            <li>
+                                <a href="project4.html"
+                                    class="block px-3.5 py-2 border-b-2 border-transparent hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">Project 4
+                                </a>
+                            </li>
+                            <li>
+                                <a href="project5.html"
+                                    class="block px-3.5 py-2 border-b-2 border-transparent hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">Project 5
+                                </a>
+                            </li>
+                            <li>
+                                <a href="project6.html"
+                                    class="block px-3.5 py-2 border-b-2 border-transparent hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">Project 6
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li aria-hidden="true" class="hidden md:block py-2">|</li>
+                    <li><a href="contact.html"
+                            class="block px-3.5 py-2 border-b-2 border-transparent hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light) focus-visible:bg-white/10">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="col-start-2 row-start-1 flex items-center justify-self-end gap-2 md:contents">
+
                 <label for="menu-knop"
-                    class="px-3 py-2 mr-2.5 cursor-pointer rounded-lg border border-gray-300 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-(--color-accent-light) md:hidden"><svg
+                    class="px-3 py-2 mr-2.5 cursor-pointer rounded-lg border border-gray-300 peer-focus-visible:outline-2 md:hidden peer-focus-visible:outline-offset-2 peer-focus-visible:outline-(--color-accent-light)"><svg
                         xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
                         stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
                         class="lucide lucide-menu preview-icon">
@@ -44,63 +116,8 @@
                         <path d="M4 19h16" />
                     </svg></label>
 
-                <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
-                    <ul class="flex flex-col md:flex-row md:items-center gap-x-1 gap-y-2 pr-2.5">
-                        <li><a href="index.html"
-                                class="block px-3.5 py-2 border-b-2 border-transparent hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">Home</a>
-                        </li>
-                        <li aria-hidden="true" class="hidden md:block py-2">|</li>
-                        <li class="group relative">
-                            <a href="portfolio.html"
-                                class="block px-3.5 py-2 border-b-2 border-b-(--color-accent-light) font-semibold hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">Portfolio
-                            </a>
-                            <ul
-                                class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border border-gray-300 bg-(--color-background) p-2 shadow group-hover:block group-focus-within:block">
-                                <li>
-                                    <a href="project-webwiz.html"
-                                        class="block px-3.5 py-2 border-b-2 border-transparent hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">WebWiz
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="project2.html" aria-current="page"
-                                        class="block px-3.5 py-2 border-b-2 border-b-(--color-accent-light) hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">Project
-                                        2
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="project3.html"
-                                        class="block px-3.5 py-2 border-b-2 border-transparent hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">Project
-                                        3
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="project4.html"
-                                        class="block px-3.5 py-2 border-b-2 border-transparent hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">Project
-                                        4
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="project5.html"
-                                        class="block px-3.5 py-2 border-b-2 border-transparent hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">Project
-                                        5
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="project6.html"
-                                        class="block px-3.5 py-2 border-b-2 border-transparent hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">Project
-                                        6
-                                    </a>
-                                </li>
-                            </ul>
-                        </li>
-                        <li aria-hidden="true" class="hidden md:block py-2">|</li>
-                        <li><a href="contact.html"
-                                class="block px-3.5 py-2 border-b-2 border-transparent hover:bg-white/10 hover:rounded uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">Contact</a>
-                        </li>
-                    </ul>
-                </nav>
                 <button id="modus-knop" type="button" aria-label="Schakel naar lichte modus"
-                    class="px-3 py-2 mr-2.5 cursor-pointer rounded-lg border border-gray-300 focus-visible:outline-none focus-visible:border-(--color-accent-light)">
+                    class="px-3 py-2 mr-2.5 cursor-pointer rounded-lg border border-gray-300 focus-visible:outline-none focus-visible:border-(--color-accent-light) md:col-start-3 md:row-start-1">
                     <svg id="icoon-zon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
                         stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
                         class="w-6 h-6" aria-hidden="true">
