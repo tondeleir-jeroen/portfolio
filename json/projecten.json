@@ -7,11 +7,11 @@
         "link": "project-webwiz.html"
     },
     {
-        "titel": "Project 2",
-        "samenvatting": "Dit project komt er aan in de toekomst.",
+        "titel": "Weather Dashboard",
+        "samenvatting": "Bekijk mijn weerapplicatie, ontwikkeld met JavaScript en een API, die het actuele weer en de weersvoorspelling weergeeft.",
         "afbeelding": "assets/images/fillers/small-logo-filler.png",
         "alt": "Placeholder image voor nieuwe projecten",
-        "link": "project2.html"
+        "link": "project-weerapplicatie.html"
     },
     {
         "titel": "Project 3",

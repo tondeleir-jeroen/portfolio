@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jeroen-tondeleir.netlify.app/sitemap.xml
