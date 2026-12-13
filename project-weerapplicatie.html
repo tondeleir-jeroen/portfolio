@@ -14,10 +14,9 @@
     <meta property="og:title" content="Weather Dashboard | Jeroen Tondeleir">
     <meta property="og:description" content="Bekijk mijn weerapplicatie, ontwikkeld met JavaScript en een API, die het actuele weer en de weersvoorspelling weergeeft.">
     <meta property="og:url" content="https://jeroen-tondeleir.netlify.app/project-weerapplicatie">
-    <meta property="og:image" content="https://jeroen-tondeleir.netlify.app/assets/images/site-thumbnail.png">
+    <meta property="og:image" content="https://jeroen-tondeleir.netlify.app/assets/images/delen/site-thumbnail.png">
     <meta property="og:image:alt" content="logo van Jeroen Tondeleir, student Systeem- en Netwerkbeheer ">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="robots" content="noindex">
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
     <script defer src="js/menu.js"></script>
@@ -29,7 +28,7 @@
     <meta name="apple-mobile-web-app-title" content="JT Portfolio" />
     <meta name="theme-color" content="#0F172A" />
     <link rel="manifest" href="assets/images/logo/favicon/site.webmanifest" />
-    <link rel="icon" type="image/x-icon" href="assets/images/logo/logo.svg">
+    <link rel="icon" type="image/svg+xml" href="assets/images/logo/logo.svg">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -37,7 +36,7 @@
         "name": "Weather Dashboard",
         "description": "Bekijk mijn weerapplicatie, ontwikkeld met JavaScript en een API, die het actuele weer en de weersvoorspelling weergeeft.",
         "url": "https://jeroen-tondeleir.netlify.app/project-weerapplicatie",
-        "image": "https://jeroen-tondeleir.netlify.app/assets/images/fillers/small-logo-filler.png",
+        "image": "https://jeroen-tondeleir.netlify.app/assets/images/projecten/project-weerapplicatie-big.webp",
         "inLanguage": "nl-BE",
         "author": {
         "@type": "Person",
@@ -63,7 +62,7 @@
                 <img class="h-14 w-14" src="assets/images/logo/logo.svg" alt="Logo" width="600" height="600">
             </a>
 
-            <input type="checkbox" id="menu-knop" class="peer sr-only">
+            <input type="checkbox" id="menu-knop" aria-label="menuknop" class="peer sr-only">
 
             <nav aria-label="Hoofdmenu"
                 class="hidden col-span-2 col-start-1 row-start-2 w-full peer-checked:block md:col-span-1 md:col-start-2 md:row-start-1 md:block md:w-auto md:justify-self-end">
@@ -180,7 +179,8 @@
                 <a href="portfolio.html"
                     class="mb-4 block w-full md:w-auto md:justify-self-start text-center font-bold bg-white/7 text-[15px] px-7 py-3 rounded border border-[#555555] hover:border-(--color-accent-light) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-accent-light)">Terug
                     naar portfolio</a>
-                <h1 class="text-2xl font-bold mb-6 md:text-4xl">Weather Dashboard</h1>
+                <h1 class="text-2xl font-bold mb-4 md:text-4xl">Weather Dashboard</h1>
+                <p class="mb-6">Meer informatie over het project kan u onder de applicatie vinden.</p>
 
                 <section aria-label="Weer opzoeken en bekijken" class="space-y-6">
                     <div class="rounded-lg border border-gray-700 p-4">
@@ -285,27 +285,33 @@
                     </li>
                     <li class="border-b mb-2">
                         <p class="font-bold uppercase mb-2">Type project</p>
-                        <p class="mb-4">Publieke API en javascript</p>
+                        <p class="mb-4">Webapplicatie / Front-end development</p>
                     </li>
                     <li class="border-b md:border-b-0 lg:border-b mb-2">
                         <p class="font-bold uppercase mb-2">Rol</p>
-                        <p class="mb-4">Webtechnologie in opleiding</p>
+                        <p class="mb-4">Front-end developer & API-integratie in opleiding</p>
                     </li>
                     <li>
                         <h2 class="font-bold text-xl mb-4">Gebruikte technologieën</h2>
                         <ul class="flex flex-wrap gap-2 mb-8">
                             <li
                                 class="bg-teal-400/10 text-teal-300 text-sm px-3 py-1 rounded-full border border-(--color-accent-dark) light:bg-transparent light:text-black">
-                                API</li>
+                                HTML5</li>
                             <li
                                 class="bg-teal-400/10 text-teal-300 text-sm px-3 py-1 rounded-full border border-(--color-accent-dark) light:bg-transparent light:text-black">
                                 Javascript</li>
                             <li
                                 class="bg-teal-400/10 text-teal-300 text-sm px-3 py-1 rounded-full border border-(--color-accent-dark) light:bg-transparent light:text-black">
-                                AI</li>
+                                Tailwind CSS v4</li>
                             <li
                                 class="bg-teal-400/10 text-teal-300 text-sm px-3 py-1 rounded-full border border-(--color-accent-dark) light:bg-transparent light:text-black">
-                                SVG</li>
+                                Open-Meteo API</li>
+                            <li
+                                class="bg-teal-400/10 text-teal-300 text-sm px-3 py-1 rounded-full border border-(--color-accent-dark) light:bg-transparent light:text-black">
+                                REST API-integratie</li>
+                            <li
+                                class="bg-teal-400/10 text-teal-300 text-sm px-3 py-1 rounded-full border border-(--color-accent-dark) light:bg-transparent light:text-black">
+                                JSON</li>
                         </ul>
                     </li>
                 </ul>
